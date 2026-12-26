@@ -5,6 +5,7 @@ import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { LiquidButton } from "@/components/ui/liquid-button";
 import { REPO_URL } from "@/lib/releases";
 import { cn } from "@/lib/utils";
 
@@ -49,19 +50,15 @@ export function Navbar() {
         </div>
 
         <div className="hidden items-center gap-2.5 md:flex">
-          <a
-            href={REPO_URL}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center justify-center rounded-lg border border-border-hairline bg-surface-elevated px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:border-[#4a4a4a] hover:bg-[#2d2d2d]"
-          >
-            GitHub
+          <a href={REPO_URL} target="_blank" rel="noreferrer" className="inline-flex">
+            <LiquidButton variant="default" size="sm" tabIndex={-1}>
+              GitHub
+            </LiquidButton>
           </a>
-          <Link
-            href="/download"
-            className="inline-flex items-center justify-center rounded-lg border border-white bg-white px-4 py-2 text-[13px] font-semibold text-black transition-colors hover:bg-[#e8e8e8]"
-          >
-            Download
+          <Link href="/download" className="inline-flex">
+            <LiquidButton variant="accent" size="sm" tabIndex={-1}>
+              Download
+            </LiquidButton>
           </Link>
         </div>
 

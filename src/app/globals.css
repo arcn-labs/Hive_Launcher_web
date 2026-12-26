@@ -71,3 +71,43 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #404040;
 }
+
+/* MaskButton sprite-sheet animations */
+@keyframes mask-nature-in {
+  from {
+    -webkit-mask-position: 0 0;
+    mask-position: 0 0;
+  }
+  to {
+    -webkit-mask-position: 100% 0;
+    mask-position: 100% 0;
+  }
+}
+@keyframes mask-nature-out {
+  from {
+    -webkit-mask-position: 100% 0;
+    mask-position: 100% 0;
+  }
+  to {
+    -webkit-mask-position: 0 0;
+    mask-position: 0 0;
+  }
+}
+.animate-mask-nature-in {
+  animation: mask-nature-in 0.7s steps(22) forwards;
+}
+.animate-mask-nature-out {
+  animation: mask-nature-out 0.7s steps(22) forwards;
+}
+.animate-mask-urban-in {
+  animation: mask-nature-in 0.7s steps(29) forwards;
+}
+.animate-mask-urban-out {
+  animation: mask-nature-out 0.7s steps(29) forwards;
+}
+.animate-mask-forest-in {
+  animation: mask-nature-in 0.7s steps(70) forwards;
+}
+.animate-mask-forest-out {
+  animation: mask-nature-out 0.7s steps(70) forwards;
+}
